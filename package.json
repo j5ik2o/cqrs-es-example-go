@@ -7,6 +7,6 @@
     "postinstall": "aislop-tools"
   },
   "devDependencies": {
-    "aislop": "0.20.1"
+    "aislop": "0.22.2"
   }
 }
